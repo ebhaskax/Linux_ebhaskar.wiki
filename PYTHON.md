@@ -9,9 +9,12 @@ Basic of python will be covered in this wiki
 
 ###  declaration 
 a=dict()
+
 b={"1":"bhaskar,"2":"pooji,"3":"deepika}
+
 list=[1,2,3,4,5]
 e=dict.fromkeys(list,25)
+
 c={}
 
 ### Accessing 
